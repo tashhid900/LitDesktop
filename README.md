@@ -1,5 +1,5 @@
 # LitDesktop
-
+ ![Image Alt](https://github.com/tashhid900/LitDesktop/blob/182d6c50702dec808936f0e274068ead7af801ec/1.png)
 **A Windows 11 desktop organizer that lets you choose what stays, find what you moved, and catch exact duplicates.**
 
 LitDesktop turns a cluttered desktop into a searchable archive. Review files before they move, organize them with rules you control, and restore eligible files from the action ledger.
