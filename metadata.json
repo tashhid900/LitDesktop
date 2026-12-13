@@ -1,0 +1,6 @@
+{
+  "name": "LitDesktop — Windows 11 Desktop Organizer & Hash Deduplicator",
+  "description": "High-speed Windows 11 desktop file organizer with customizable date sorting rules, SHA-256 duplicate detection, non-C: drive free space guard, action ledger, and graphical activity dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
